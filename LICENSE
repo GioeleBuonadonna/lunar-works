@@ -1,0 +1,54 @@
+Lunar Works — Licensing guide
+
+Copyright (c) 2026 Lunar Works contributors
+Source location: https://github.com/GioeleBuonadonna/lunar-works
+
+The following licenses apply by material. They are not a choice of three
+alternative licenses for any one file. Preserve applicable notices and
+consult the full texts in LICENSES/.
+
+1. Hardware — CERN-OHL-S-2.0
+
+Original hardware design sources are licensed under the CERN Open Hardware
+Licence Version 2 – Strongly Reciprocal. These include parts and assemblies,
+CAD models, scripts defining geometry, manufacturing drawings, bills of
+materials, fabrication and print files, and packaging designs. This includes
+technical information needed to make, assemble or test a product, even when
+it is delivered in a document or embedded in a software file.
+
+Full terms: LICENSES/CERN-OHL-S-2.0.txt
+
+2. Documentation and media — CC-BY-SA-4.0
+
+Original explanatory writing, research reports, manuals, illustrations,
+cover art, photographs and animations are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International. This covers the editorial material
+in mixed documents. The underlying hardware design sources remain under
+the hardware license above. README.md and CONTRIBUTING.md are documentation.
+
+Suggested credit: Lunar Works contributors, title and revision of the work,
+https://github.com/GioeleBuonadonna/lunar-works, CC BY-SA 4.0.
+Identify changes and retain any specific credits supplied with the work.
+
+Full terms: LICENSES/CC-BY-SA-4.0.txt
+
+3. Standalone software — MIT
+
+Original standalone software, including independent utilities for analysis,
+validation and visualization, is licensed under the MIT License. A program
+that defines the design of a specific part or assembly is hardware source
+under section 1. Separate general-purpose utilities from design definitions.
+
+Full terms: LICENSES/MIT.txt
+
+4. Name, logo and third-party material
+
+The Lunar Works logo artwork is excluded from these public licenses.
+No trademark rights in the Lunar Works name or logo are granted. Factual
+attribution and references to this project are welcome. Do not imply
+endorsement of a derivative project or product.
+
+Third-party material remains subject to its own terms. License texts are
+reproduced under their respective terms. File-specific notices and sidecar
+files identify exceptions and the scopes of mixed works. Nothing here
+limits rights granted by the applicable licenses or by law.
