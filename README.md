@@ -13,7 +13,11 @@ The project studies how tools can travel as compact kits, be assembled on site a
 
 ## Project status
 
-**LW-001 · Axial assembly hammer** is our first design study. It explores how to seat a hinge pin where there is too little room to swing a hammer. The release mechanism still needs testing. No hardware files have been released yet.
+[**LW-001 F1C · Axial assembly hammer**](tools/LW-001/) explores how to seat a hinge pin where there is too little room to swing a hammer. This experimental concept includes CAD and a guided fit study. Automatic reset remains unproven. Use a spring-free mock-up only.
+
+[![LW-001 F1C concept illustration](tools/LW-001/docs/LW-001F1C-Cover.png)](tools/LW-001/)
+
+[Watch the cycle](tools/LW-001/docs/LW-001F1C-Assembly.gif) · [Read the brief](tools/LW-001/docs/LW-001F1C-Brief.pdf) · [Explore the source files](tools/LW-001/source/)
 
 ## How to read a study
 

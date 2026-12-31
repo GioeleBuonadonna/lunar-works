@@ -1,0 +1,13 @@
+position,code,revision,quantity,part,function,supply
+01,LWC-000010,02,1,Cam frame,"Guides, ramp and stop",print
+02,LWC-000011,01,2,Guide plate,Closes and guides the striker,print
+03,LWC-000012,03,1,Plunger,Transfers thrust and impact,print
+04,LWC-000013,02,1,Striker,Carries the gate and strikes 03,print
+05,LWC-000007,02,1,Gate,Releases the plunger stem,print
+06,LWC-000014,01,1,T-slot tip,Replaceable contact face,print
+07,LWC-000015,02,1,Return spring,Extends the plunger,candidate only - omit
+08,LWC-000016,02,1,Gate spring,Lifts the gate,candidate only - omit
+09,LWC-000017,02,1,Drive spring,Accelerates the striker,candidate only - omit
+10,LWC-000018,01,8,M4 × 40 screw,Clamps both plates,purchase
+11,LWC-000019,01,16,M4 washer,Spreads bearing load,purchase
+12,LWC-000020,01,8,M4 nut,Secures the screw,purchase

@@ -1,0 +1,14 @@
+slot,part,quantity,x,y,z,dx,dy,dz,orientation,protection
+01,LWC-000010,1,0,0,0,220,59,28,XYZ,Keep ramp clear
+02a,LWC-000011,1,220,0,0,220,59,13,XYZ,Flat support and divider
+02b,LWC-000011,1,440,0,0,220,59,13,XYZ,Flat support and divider
+03,LWC-000012,1,660,0,0,98,24,27,XYZ,Bridge under shaft
+06,LWC-000014,1,758,0,0,59,26,27,XYZ,Protect striking face
+04,LWC-000013,1,817,0,0,44,30,27,XYZ,Guard bore edges
+05,LWC-000007,1,861,0,0,12,28,16,XYZ,Window guard
+09,LWC-000017,1,873,0,0,78,25,25,axis X,Individual tube
+07,LWC-000015,1,951,0,0,44,24,24,axis X,Individual tube
+08,LWC-000016,1,995,0,0,15,10,10,axis X,Numbered capsule
+10,LWC-000018,8,1010,0,0,48,35,20,axis X,Four by two comb
+11,LWC-000019,16,1058,0,0,14,14,18,axis Z,Bag on spindle
+12,LWC-000020,8,1072,0,0,24,22,16,axis Z,Two by two by two pockets

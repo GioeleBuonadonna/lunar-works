@@ -1,0 +1,16 @@
+effective_mass_g,adverse_N,final_margin_N,first_touch_ms,static_margin
+5,0.1,0.661294,5.172535,positive
+5,0.25,0.511294,5.456286,positive
+5,0.5,0.261294,6.057324,positive
+5,0.55,0.211294,6.203887,positive
+5,0.8,-0.038706,,stall possible
+15,0.1,0.661294,8.959093,positive
+15,0.25,0.511294,9.450564,positive
+15,0.5,0.261294,10.491593,positive
+15,0.55,0.211294,10.745447,positive
+15,0.8,-0.038706,,stall possible
+25,0.1,0.661294,11.56614,positive
+25,0.25,0.511294,12.200625,positive
+25,0.5,0.261294,13.544588,positive
+25,0.55,0.211294,13.872312,positive
+25,0.8,-0.038706,,stall possible
